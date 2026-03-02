@@ -1,0 +1,369 @@
+{
+  "student_metadata": {
+    "name": "Amod Ranjan",
+    "roll_number": "230089",
+    "course": "Advanced Machine Learning",
+    "exam": "Mid- Semester Examination",
+    "part": "Part A",
+    "submission_date": "2026-03-02"
+  },
+  "llm_tools_used": [
+    {
+      "tool_name": "ChatGPT",
+      "model": "GPT-4",
+      "provider": "OpenAI"
+    }
+  ],
+  "full_llm_interaction_log": [
+    {
+      "interaction_id": 1,
+      "date": "2026-03-02",
+      "tool_name": "ChatGPT",
+      "model": "GPT-4",
+      "purpose": "Initial paper search request",
+      "prompt": "find any research paper which follow all the rules mentioned in this pdf and can you find little dsa vbased",
+      "llm_response_used": "Yes",
+      "how_it_helped": "",
+      "student_verification": "",
+      "confidence_level": 0
+    },
+    {
+      "interaction_id": 2,
+      "date": "2026-03-02",
+      "tool_name": "ChatGPT",
+      "model": "GPT-4",
+      "purpose": "Request for easy-to-reproduce paper",
+      "prompt": "the paper should be easy to reproduce",
+      "llm_response_used": "Yes",
+      "how_it_helped": "",
+      "student_verification": "",
+      "confidence_level": 0
+    },
+    {
+      "interaction_id": 3,
+      "date": "2026-03-02",
+      "tool_name": "ChatGPT",
+      "model": "GPT-4",
+      "purpose": "Request for even easier paper",
+      "prompt": "give me some easy one if its not dsa based then also it will work",
+      "llm_response_used": "Yes",
+      "how_it_helped": "",
+      "student_verification": "",
+      "confidence_level": 0
+    },
+    {
+      "interaction_id": 4,
+      "date": "2026-03-02",
+      "tool_name": "ChatGPT",
+      "model": "GPT-4",
+      "purpose": "Request to apply page limit",
+      "prompt": "apply page limit to 10",
+      "llm_response_used": "Yes",
+      "how_it_helped": "",
+      "student_verification": "",
+      "confidence_level": 0
+    },
+    {
+      "interaction_id": 5,
+      "date": "2026-03-02",
+      "tool_name": "ChatGPT",
+      "model": "GPT-4",
+      "purpose": "Ask about a specific paper (Spatial and anatomical regularization of SVM)",
+      "prompt": "Spatial and anatomical regularization of SVM for brain image analysis how about this",
+      "llm_response_used": "Yes",
+      "how_it_helped": "",
+      "student_verification": "",
+      "confidence_level": 0
+    },
+    {
+      "interaction_id": 6,
+      "date": "2026-03-02",
+      "tool_name": "ChatGPT",
+      "model": "GPT-4",
+      "purpose": "Request for GMM paper",
+      "prompt": "is there any other on gmm then",
+      "llm_response_used": "Yes",
+      "how_it_helped": "",
+      "student_verification": "",
+      "confidence_level": 0
+    },
+    {
+      "interaction_id": 7,
+      "date": "2026-03-02",
+      "tool_name": "ChatGPT",
+      "model": "GPT-4",
+      "purpose": "Ask about Static Analysis of Binary Executables paper",
+      "prompt": "Static Analysis of Binary Executables Using Structural SVMs how about this paper?",
+      "llm_response_used": "Yes",
+      "how_it_helped": "",
+      "student_verification": "",
+      "confidence_level": 0
+    },
+    {
+      "interaction_id": 8,
+      "date": "2026-03-02",
+      "tool_name": "ChatGPT",
+      "model": "GPT-4",
+      "purpose": "Verify if that paper meets all criteria",
+      "prompt": "does this project meet all criteria given in the pdf",
+      "llm_response_used": "Yes",
+      "how_it_helped": "",
+      "student_verification": "",
+      "confidence_level": 0
+    },
+    {
+      "interaction_id": 9,
+      "date": "2026-03-02",
+      "tool_name": "ChatGPT",
+      "model": "GPT-4",
+      "purpose": "Request for ARIMA paper",
+      "prompt": "suggest me some paper on arima model then based on the above details that I have provided",
+      "llm_response_used": "Yes",
+      "how_it_helped": "",
+      "student_verification": "",
+      "confidence_level": 0
+    },
+    {
+      "interaction_id": 10,
+      "date": "2026-03-02",
+      "tool_name": "ChatGPT",
+      "model": "GPT-4",
+      "purpose": "Request for list of SVM papers from allowed venues not in blocklist",
+      "prompt": "give me list of all papers published on svm between 2009 and 2012 and accepted in the listed organisation in the pdf and also not there in the this list [list provided]",
+      "llm_response_used": "Yes",
+      "how_it_helped": "",
+      "student_verification": "",
+      "confidence_level": 0
+    },
+    {
+      "interaction_id": 11,
+      "date": "2026-03-02",
+      "tool_name": "ChatGPT",
+      "model": "GPT-4",
+      "purpose": "Request for detailed review of Multiple Kernels for Object Detection",
+      "prompt": "Multiple Kernels for Object Detection - you suggested this so on scale of 5 give me detailed review of its difficulty, implementation, dataset availability and all",
+      "llm_response_used": "Yes",
+      "how_it_helped": "",
+      "student_verification": "",
+      "confidence_level": 0
+    },
+    {
+      "interaction_id": 12,
+      "date": "2026-03-02",
+      "tool_name": "ChatGPT",
+      "model": "GPT-4",
+      "purpose": "Ask about computational requirements with reduced kernel size",
+      "prompt": "as you suggested that I can run this with reduced kernal size so in that case how much computational will be required?",
+      "llm_response_used": "Yes",
+      "how_it_helped": "",
+      "student_verification": "",
+      "confidence_level": 0
+    },
+    {
+      "interaction_id": 13,
+      "date": "2026-03-02",
+      "tool_name": "ChatGPT",
+      "model": "GPT-4",
+      "purpose": "Check feasibility on MacBook with 20GB free space",
+      "prompt": "i have macbook pro 13 with only 20 gb of free space will I be able to run this?",
+      "llm_response_used": "Yes",
+      "how_it_helped": "",
+      "student_verification": "",
+      "confidence_level": 0
+    },
+    {
+      "interaction_id": 14,
+      "date": "2026-03-02",
+      "tool_name": "ChatGPT",
+      "model": "GPT-4",
+      "purpose": "Ask about phishing detection paper suitability",
+      "prompt": "Employs SVM for text classification to detect phishing URLs, classifying them based on their content and features. will this paper work for this assignment?",
+      "llm_response_used": "Yes",
+      "how_it_helped": "",
+      "student_verification": "",
+      "confidence_level": 0
+    },
+    {
+      "interaction_id": 15,
+      "date": "2026-03-02",
+      "tool_name": "ChatGPT",
+      "model": "GPT-4",
+      "purpose": "Request for text classification SVM paper",
+      "prompt": "suggest me some paper that deals with text based classification using svm and complies with the given pdf",
+      "llm_response_used": "Yes",
+      "how_it_helped": "",
+      "student_verification": "",
+      "confidence_level": 0
+    },
+    {
+      "interaction_id": 16,
+      "date": "2026-03-02",
+      "tool_name": "ChatGPT",
+      "model": "GPT-4",
+      "purpose": "Affirmative response for reproduction guide",
+      "prompt": "yes",
+      "llm_response_used": "Yes",
+      "how_it_helped": "",
+      "student_verification": "",
+      "confidence_level": 0
+    },
+    {
+      "interaction_id": 17,
+      "date": "2026-03-02",
+      "tool_name": "ChatGPT",
+      "model": "GPT-4",
+      "purpose": "Request for PDF link of Baselines and Bigrams paper",
+      "prompt": "give me the link of pdf of this research paper",
+      "llm_response_used": "Yes",
+      "how_it_helped": "",
+      "student_verification": "",
+      "confidence_level": 0
+    },
+    {
+      "interaction_id": 18,
+      "date": "2026-03-02",
+      "tool_name": "ChatGPT",
+      "model": "GPT-4",
+      "purpose": "Inform that paper is taken, request alternative",
+      "prompt": "this paper is already taken suggest me different but similar",
+      "llm_response_used": "Yes",
+      "how_it_helped": "",
+      "student_verification": "",
+      "confidence_level": 0
+    },
+    {
+      "interaction_id": 19,
+      "date": "2026-03-02",
+      "tool_name": "ChatGPT",
+      "model": "GPT-4",
+      "purpose": "Request for textual data SVM/GMM paper not taken",
+      "prompt": "give me research paper where i have to deal with textual data using svm or gmm which also complies with the pdf and not taken by anyone",
+      "llm_response_used": "Yes",
+      "how_it_helped": "",
+      "student_verification": "",
+      "confidence_level": 0
+    },
+    {
+      "interaction_id": 20,
+      "date": "2026-03-02",
+      "tool_name": "ChatGPT",
+      "model": "GPT-4",
+      "purpose": "Request for list of text classification papers with PDF links",
+      "prompt": "give me list of text based classification model research paper from 2009 to 2012 that complies with the pdf guidelines and can be implemented on my device with the suggested paper also provide link of pdf",
+      "llm_response_used": "Yes",
+      "how_it_helped": "",
+      "student_verification": "",
+      "confidence_level": 0
+    },
+    {
+      "interaction_id": 21,
+      "date": "2026-03-02",
+      "tool_name": "ChatGPT",
+      "model": "GPT-4",
+      "purpose": "Ask about graph-kernels paper",
+      "prompt": "Using graph-kernels to represent semantic information in text classification how about selecting this paper?",
+      "llm_response_used": "Yes",
+      "how_it_helped": "",
+      "student_verification": "",
+      "confidence_level": 0
+    },
+    {
+      "interaction_id": 22,
+      "date": "2026-03-02",
+      "tool_name": "ChatGPT",
+      "model": "GPT-4",
+      "purpose": "Ask about Multiple Kernels for Object Detection again",
+      "prompt": "how about this one then Multiple Kernels for Object Detection",
+      "llm_response_used": "Yes",
+      "how_it_helped": "",
+      "student_verification": "",
+      "confidence_level": 0
+    },
+    {
+      "interaction_id": 23,
+      "date": "2026-03-02",
+      "tool_name": "ChatGPT",
+      "model": "GPT-4",
+      "purpose": "Ask publication year of that paper",
+      "prompt": "when was this paper published",
+      "llm_response_used": "Yes",
+      "how_it_helped": "",
+      "student_verification": "",
+      "confidence_level": 0
+    },
+    {
+      "interaction_id": 24,
+      "date": "2026-03-02",
+      "tool_name": "ChatGPT",
+      "model": "GPT-4",
+      "purpose": "Ask if contribution is methodological",
+      "prompt": "Is the primary contribution of this paper methodological?",
+      "llm_response_used": "Yes",
+      "how_it_helped": "",
+      "student_verification": "",
+      "confidence_level": 0
+    },
+    {
+      "interaction_id": 25,
+      "date": "2026-03-02",
+      "tool_name": "ChatGPT",
+      "model": "GPT-4",
+      "purpose": "Ask about dataset and compute requirements",
+      "prompt": "Does the paper require any of the following? Special approval / restricted access dataset; Proprietary / industry data; Medical / clinical data; Heavy compute (GPU / cluster); None of the above",
+      "llm_response_used": "Yes",
+      "how_it_helped": "",
+      "student_verification": "",
+      "confidence_level": 0
+    },
+    {
+      "interaction_id": 26,
+      "date": "2026-03-02",
+      "tool_name": "ChatGPT",
+      "model": "GPT-4",
+      "purpose": "Request for JSON file of prompts",
+      "prompt": "In the format mentioned in the pdf give me json file for the prompts that I have done to you",
+      "llm_response_used": "Yes",
+      "how_it_helped": "",
+      "student_verification": "",
+      "confidence_level": 0
+    }
+  ],
+    "top_5_prompts": [
+    {
+      "rank": 1,
+      "interaction_id": 13,
+      "prompt": "i have macbook pro 13 with only 20 gb of free space will I be able to run this?",
+      "why_important": "This was the most critical question because it directly addressed the core feasibility constraint of your hardware. The answer confirmed that with a simplified setup, you could run the experiments within your storage limits, giving you confidence to proceed."
+    },
+    {
+      "rank": 2,
+      "interaction_id": 12,
+      "prompt": "as you suggested that I can run this with reduced kernal size so in that case how much computational will be required?",
+      "why_important": "This question helped quantify the trade-off between simplification and computational load. Understanding that a reduced setup would take only 3-5 hours on your MacBook made the paper manageable and realistic for your situation."
+    },
+    {
+      "rank": 3,
+      "interaction_id": 11,
+      "prompt": "Multiple Kernels for Object Detection - you suggested this so on scale of 5 give me detailed review of its difficulty, implementation, dataset availability and all",
+      "why_important": "Requesting a detailed review allowed you to assess all practical aspects—difficulty, dataset access, and code availability—before committing. This holistic view ensured the paper was not only compliant but also executable on your machine."
+    },
+    {
+      "rank": 4,
+      "interaction_id": 25,
+      "prompt": "Does the paper require any of the following? Special approval / restricted access dataset; Proprietary / industry data; Medical / clinical data; Heavy compute (GPU / cluster); None of the above",
+      "why_important": "This checklist-style question directly verified that the paper avoids all problematic requirements (restricted data, heavy compute). It confirmed that the paper uses public datasets and CPU-only methods, eliminating potential roadblocks."
+    },
+    {
+      "rank": 5,
+      "interaction_id": 2,
+      "prompt": "the paper should be easy to reproduce",
+      "why_important": "This early request set the foundation for your entire search. It guided every subsequent recommendation toward papers that could be realistically reproduced on a standard laptop, ultimately leading to a feasible choice."
+    }
+  ],
+  "student_declaration": {
+    "statement": "I declare that this JSON file contains a complete and honest record of my LLM usage for Part A.",
+    "understanding_acknowledged": true,
+    "signature": "Amod Ranjan",
+    "date": "2026-03-02"
+  }
+}
