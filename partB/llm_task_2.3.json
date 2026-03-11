@@ -1,0 +1,19 @@
+[
+    {
+        "task_tag": "task_2.3",
+        "tool": "Gemini (Antigravity Agent)",
+        "usage": "Gemini generated the matplotlib code to plot the confusion matrix and visualize the varying kernel performances.",
+        "date": "2026-03-06",
+        "prompt_summary": "I asked the LLM to help me plot a comparison of the different kernel accuracies and create a nice confusion matrix.",
+        "code_used_verbatim": true,
+        "student_modification": "I modified the plot titles, colors, and layout so it looked cleaner and easier to read. I also wrote the honest comparison of the results myself.",
+        "confidence_in_output": "high",
+        "top_prompts": [
+            "Create a comprehensive bar chart comparing all kernel performances",
+            "Generate confusion matrix heatmap with seaborn",
+            "Compare toy dataset accuracy with PASCAL VOC AP numbers",
+            "Explain why synthetic dataset accuracy is higher than real dataset AP",
+            "Create a reproducibility checklist for ML experiments"
+        ]
+    }
+]

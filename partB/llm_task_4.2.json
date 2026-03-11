@@ -1,0 +1,26 @@
+[
+    {
+        "task_tag": "task_4.2",
+        "tool": "Gemini (Antigravity Agent)",
+        "usage": "Gemini drafted the template for this JSON disclosure structure.",
+        "date": "2026-03-06",
+        "prompt_summary": "I asked the LLM to generate the JSON template required by the assignment constraints.",
+        "code_used_verbatim": false,
+        "student_modification": "I manually filled out all the fields in all 10 JSON files with my own reflections and top prompts.",
+        "confidence_in_output": "high",
+        "top_prompts": [
+            "Create LLM usage JSON with task_tag and code_used_verbatim fields",
+            "List the top 5 prompts used for each task",
+            "Describe student modifications for each task's LLM-generated content",
+            "Format JSON files consistently across all tasks",
+            "Assess confidence level for each task output"
+        ],
+        "overall_top_5_prompts": [
+            "Describe the Vedaldi et al. 2009 MKL method step-by-step with paper equation/section references",
+            "Implement chi-squared and RBF-chi2 kernels for histogram features, following Eq. 1 of the paper",
+            "Create a synthetic Dirichlet-distributed histogram dataset with 3 feature channels of varying discriminability",
+            "Perform ablation study: remove feature channels and replace non-linear kernels with linear to measure component contributions",
+            "Demonstrate failure mode by violating the histogram normalization assumption and show recovery via L1 normalization"
+        ]
+    }
+]

@@ -1,0 +1,19 @@
+[
+    {
+        "task_tag": "task_1.3",
+        "tool": "Gemini (Antigravity Agent)",
+        "usage": "Gemini helped me understand the exact baselines the authors were comparing against, since the paper references a lot of prior work.",
+        "date": "2026-03-06",
+        "prompt_summary": "I asked what the primary baseline was and why the authors believed their MKL method was better.",
+        "code_used_verbatim": false,
+        "student_modification": "I synthesized the LLM outputs and added my own reasoning for the scenario where the baseline might actually outperform this paper.",
+        "confidence_in_output": "high",
+        "top_prompts": [
+            "What is the main baseline in Vedaldi et al 2009 Section 6",
+            "Why does a single-feature channel detector fail for diverse object categories",
+            "How does MKL address the single-channel limitation",
+            "When would MKL not help compared to a simple baseline",
+            "Explain the bias-variance tradeoff in kernel combination"
+        ]
+    }
+]

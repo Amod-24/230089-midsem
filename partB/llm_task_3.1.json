@@ -1,0 +1,19 @@
+[
+    {
+        "task_tag": "task_3.1",
+        "tool": "Gemini (Antigravity Agent)",
+        "usage": "I used Gemini to help structure the code to cleanly remove specific channels and switch out the kernels.",
+        "date": "2026-03-06",
+        "prompt_summary": "I asked for help modifying the previous MKL code to drop specific channels and to restrict the kernels to only linear ones.",
+        "code_used_verbatim": true,
+        "student_modification": "I decided which specific channels to ablate (the strongest vs the weakest) and wrote the interpretation paragraph on my own to explain why the performance dropped.",
+        "confidence_in_output": "high",
+        "top_prompts": [
+            "Ablate feature channels by removing each one systematically",
+            "Compare linear-only vs full kernel set performance",
+            "Interpret why removing the most discriminative channel causes the largest drop",
+            "Explain the discriminative power ordering: linear < chi2 < RBF-chi2",
+            "Create summary ablation plot with performance drop annotations"
+        ]
+    }
+]

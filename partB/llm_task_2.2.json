@@ -1,0 +1,19 @@
+[
+    {
+        "task_tag": "task_2.2",
+        "tool": "Gemini (Antigravity Agent)",
+        "usage": "I used Gemini to write the core MKL grid search logic and the custom kernel implementations.",
+        "date": "2026-03-06",
+        "prompt_summary": "I asked for Python implementations of the chi-squared and RBF-chi-square kernels, and a script to run MKL via a grid search.",
+        "code_used_verbatim": true,
+        "student_modification": "I double checked the kernel formulas against the equations in the paper, adjusted the grid search step size so it wouldn't take too long to run, and added the paper citations to the code comments.",
+        "confidence_in_output": "high",
+        "top_prompts": [
+            "Implement chi-squared distance and kernel for histogram features",
+            "Implement exponential chi-squared (RBF-chi2) kernel as in Eq 1",
+            "Create a grid search over the simplex for 3-dimensional kernel weights",
+            "Train SVM with precomputed kernel matrix in scikit-learn",
+            "Compare single kernel vs combined kernel performance with cross-validation"
+        ]
+    }
+]

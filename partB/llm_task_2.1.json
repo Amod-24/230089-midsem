@@ -1,0 +1,19 @@
+[
+    {
+        "task_tag": "task_2.1",
+        "tool": "Gemini (Antigravity Agent)",
+        "usage": "I used Gemini to write the code for generating a custom synthetic Dirichlet dataset that matches the paper's feature channels.",
+        "date": "2026-03-06",
+        "prompt_summary": "I asked for a script to generate a synthetic dataset with three feature channels of varying discriminative power, along with visualizations.",
+        "code_used_verbatim": true,
+        "student_modification": "I adjusted the random seed, changed the number of samples, and tweaked the alpha parameters to make sure the discriminability was exactly how I wanted it.",
+        "confidence_in_output": "high",
+        "top_prompts": [
+            "Generate Dirichlet-distributed histograms for a binary classification dataset",
+            "Design feature channels with varying discriminability for MKL testing",
+            "Compute symmetric KL divergence between class-conditional distributions",
+            "Visualize mean histograms with error bars for multiple channels",
+            "Save a multi-array dataset to numpy npz format"
+        ]
+    }
+]

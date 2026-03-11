@@ -1,0 +1,19 @@
+[
+    {
+        "task_tag": "task_1.1",
+        "tool": "Gemini (Antigravity Agent)",
+        "usage": "I used Gemini to help me break down the complex Vedaldi09 paper into a step-by-step summary, and also to find the exact equations.",
+        "date": "2026-03-06",
+        "prompt_summary": "I asked the LLM to give me a high-level summary of the MKL method, and then drill down into each individual step.",
+        "code_used_verbatim": false,
+        "student_modification": "I rewrote the LLM's explanation to be in my own words, making sure it didn't sound too generic. I also double-checked the equation references manually.",
+        "confidence_in_output": "high",
+        "top_prompts": [
+            "Describe the method from Vedaldi et al. 2009 step-by-step with equation references",
+            "Summarize the feature extraction pipeline from Section 3",
+            "Explain the MKL formulation from Section 4 Equation 2",
+            "Describe the 3-stage cascade classifier from Section 5",
+            "Write a one-sentence summary of the paper's contribution"
+        ]
+    }
+]

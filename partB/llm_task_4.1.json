@@ -1,0 +1,19 @@
+[
+    {
+        "task_tag": "task_4.1",
+        "tool": "Gemini (Antigravity Agent)",
+        "usage": "I used Gemini to help draft the final report text and use matplotlib to put it all into a clean PDF layout.",
+        "date": "2026-03-06",
+        "prompt_summary": "I asked the LLM for a matplotlib script that could draw text and tables to generate a 4-page PDF report.",
+        "code_used_verbatim": true,
+        "student_modification": "I tweaked the page layout and font sizes so everything fit nicely within the 4-page limit, and I completely rewrote the text to make it sound like my own voice.",
+        "confidence_in_output": "high",
+        "top_prompts": [
+            "Generate a report PDF using matplotlib with 10pt font and 1-inch margins",
+            "Synthesize paper summary from task 1 notebooks",
+            "Summarize reproduction results with honest gap analysis",
+            "Describe ablation findings with quantitative comparisons",
+            "Write reflections on limitations and future work"
+        ]
+    }
+]
